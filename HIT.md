@@ -53,9 +53,9 @@ The implementation of the High Impact Incident Assignment Bot followed a structu
 
 For more information related to this process, feel free to drop an email over [pooja.prasanna@dxc.com](mailto:pooja.prasanna@dxc.com)
 
-Click here to view the video on this concept. 
+## Click here to view the video on this concept. 
 <div align="left">
 		<a href="https://www.youtube.com/watch?v=3ho5dc08U6I">
-			<img src="https://www.youtube.com/watch?v=3ho5dc08U6I/0\.jpg" style+"width:100%;">
+			<img src="https://img.youtube.com/vi/3ho5dc08U6I/0.jpg" style="width:100%;">
 		</a>
 </div>
